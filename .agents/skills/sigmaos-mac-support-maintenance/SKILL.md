@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mac-support-maintenance
-description: Maintain SigmaOS-mac-support (system): SigmaOS macOS support helpers
+description: "Maintain SigmaOS-mac-support (system): SigmaOS macOS support helpers"
 ---
 
 # SigmaOS-mac-support Maintenance & Parity Skill
