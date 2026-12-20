@@ -1,5 +1,7 @@
 # SigmaOS Mac Support
 
+SigmaOS macOS support helpers.
+
 > Forked from [AaryanSinghChauhan09/SigmaOS-mac](https://github.com/AaryanSinghChauhan09/SigmaOS-mac) (MIT). See `SIGMAOS_FORK.md`.
 
 > [!IMPORTANT]
