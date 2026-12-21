@@ -3,7 +3,7 @@ name = "sigmaos-mac-support"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-mac-support"
+description = "SigmaOS macOS support helpers"
 [[bin]]
 name = "sigmaos-mac-support"
 path = "src/main.rs"
