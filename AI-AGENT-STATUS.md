@@ -11,13 +11,13 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 1 source file(s), ~50 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(readme): replace placeholder with registry description (2026-12-20)
+- **Last commit:** docs(readme): fix broken relative See Also links to GitHub URLs (2026-12-20)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-mac-support.git
-- **Unpushed commits:** 1
+- **Unpushed commits:** 2
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —
