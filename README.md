@@ -2,8 +2,6 @@
 
 SigmaOS macOS support helpers.
 
-> Forked from [AaryanSinghChauhan09/SigmaOS-mac](https://github.com/AaryanSinghChauhan09/SigmaOS-mac) (MIT). See `SIGMAOS_FORK.md`.
-
 > [!IMPORTANT]
 > **The SigmaOS Mac and SigmaOS MX Mac teams joined Omacom, and together we built
 > the streamlined Apple Silicon version of SigmaOS, first released with SigmaOS 4.5.
