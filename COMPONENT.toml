@@ -11,4 +11,4 @@ date = "2026-12-08"
 note = "Empty scaffold repo (metadata only, no implementation). Working alternative exists in SigmaOS-mac. Repo archived (reversible via unarchive)."
 
 [maturity]
-status = "Implemented"
+status = "Consolidated"
