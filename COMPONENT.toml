@@ -2,6 +2,7 @@
 name = "SigmaOS-mac-support"
 version = "0.1.0"
 description = "SigmaOS macOS support helpers"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [consolidation]
